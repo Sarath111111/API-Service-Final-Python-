@@ -1,0 +1,1825 @@
+{
+  "info": {
+    "_postman_id": "7c668176-03dd-4566-86f3-ca3298f33392",
+    "name": "Flask Final",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "34848793"
+  },
+  "item": [
+    {
+      "name": "admin",
+      "item": [
+        {
+          "name": "users",
+          "item": [
+            {
+              "name": "getAll",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/user",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "user"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "getById",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/user/30",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "user",
+                    "30"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "add",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "user_name",
+                      "value": "Ty Mony Odam",
+                      "type": "text",
+                      "uuid": "1aea5722-99f1-4ca3-bdf9-54e3690d741c"
+                    },
+                    {
+                      "key": "email",
+                      "value": "staff@gmail.com",
+                      "type": "text",
+                      "uuid": "1870a464-84f9-44d4-a11a-556ba623323a"
+                    },
+                    {
+                      "key": "password",
+                      "value": "staff12345",
+                      "type": "text",
+                      "uuid": "fbe46113-bc16-4389-8348-9e33abd692cd"
+                    },
+                    {
+                      "key": "image_path",
+                      "type": "file",
+                      "uuid": "f6f70dad-ac8e-48a6-8ed5-ba837ec07027",
+                      "src": "/D:/MyCV/profile2.png",
+                      "disabled": true
+                    },
+                    {
+                      "key": "role",
+                      "value": "staff",
+                      "type": "text",
+                      "uuid": "a987c06b-ed36-4587-b34e-782fd4791bcb"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/user",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "user"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "user_name",
+                      "value": "Ty Mony Odam 168",
+                      "type": "text",
+                      "uuid": "f5ef8601-82db-4fd2-acf7-58d2c6a06cf7"
+                    },
+                    {
+                      "key": "email",
+                      "value": "david@gmail.com",
+                      "type": "text",
+                      "uuid": "df74a21e-6cb3-4d3c-b393-74070ed389ac",
+                      "disabled": true
+                    },
+                    {
+                      "key": "image_path",
+                      "type": "file",
+                      "uuid": "e5167ece-55f5-465f-a973-bd861d2194e5",
+                      "src": "/D:/Year4/Mobile App/videos/person.jpg"
+                    },
+                    {
+                      "key": "role",
+                      "value": "staff",
+                      "type": "text",
+                      "uuid": "61696fd2-0244-438a-8897-8dcb1f91acdd",
+                      "disabled": true
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/user/6",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "user",
+                    "6"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "delete",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/user/6",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "user",
+                    "6"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "categories",
+          "item": [
+            {
+              "name": "getAll",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": []
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/category",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "category"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "getById",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/category/30",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "category",
+                    "30"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "add",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "category_name",
+                      "value": "Lenovo",
+                      "type": "text",
+                      "uuid": "66096e70-4e5f-477e-b885-96791366111b"
+                    },
+                    {
+                      "key": "description",
+                      "value": "this is lenovo",
+                      "type": "text",
+                      "uuid": "fa0e6692-e73d-44c6-90be-0bb712bf5990"
+                    },
+                    {
+                      "key": "image_path",
+                      "type": "file",
+                      "uuid": "4f7e16a1-38c9-4dad-8e2e-ced4e633e858",
+                      "value": null,
+                      "disabled": true
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/category",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "category"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "category_name",
+                      "value": "HP",
+                      "type": "text",
+                      "uuid": "66096e70-4e5f-477e-b885-96791366111b"
+                    },
+                    {
+                      "key": "description",
+                      "value": "this is hp",
+                      "type": "text",
+                      "uuid": "fa0e6692-e73d-44c6-90be-0bb712bf5990"
+                    },
+                    {
+                      "key": "image_path",
+                      "type": "file",
+                      "uuid": "4f7e16a1-38c9-4dad-8e2e-ced4e633e858",
+                      "src": "/C:/Users/Channly/Pictures/skills/Dell_Logo.svg.png",
+                      "disabled": true
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/category/4",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "category",
+                    "4"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "delete",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/category/4",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "category",
+                    "4"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "products",
+          "item": [
+            {
+              "name": "getAll",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/product",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "product"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "getById",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/product/10",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "product",
+                    "10"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "getByCategory",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/product/category/2",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "product",
+                    "category",
+                    "2"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "add",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "category_id",
+                      "value": "3",
+                      "type": "text",
+                      "uuid": "66096e70-4e5f-477e-b885-96791366111b"
+                    },
+                    {
+                      "key": "product_name",
+                      "value": "Dell 16 Plus DB16250 Ice Blue -Utra 5 226V-16GB-1TBSSD - 16\" 2.5k-4Cell, 64WHr W11H-Office HS 2Y",
+                      "type": "text",
+                      "uuid": "fa0e6692-e73d-44c6-90be-0bb712bf5990"
+                    },
+                    {
+                      "key": "description",
+                      "type": "text",
+                      "uuid": "4f7e16a1-38c9-4dad-8e2e-ced4e633e858",
+                      "value": "CPU: Intel® Core™ Ultra 5 226V\nOS: Win 11 Home, Copilot+ PC\nLicense Office Home & Student 2024\nRAM: 16GB LPDDR5X on board\nStorage: SSD 1TB M.2\nGraphic: Intel® Arc™ Graphics\nDisplay: 16\"Non-Touch, 2.5K, IPS\nBattery: 4-cell integrated\nBacklit Copilot key Keyboard\nWeight: 4.12 lb (1.87 kg)\nWarranty: 2years"
+                    },
+                    {
+                      "key": "cost",
+                      "value": "1020",
+                      "type": "text",
+                      "uuid": "095a65a0-a355-4e13-8e31-86b6d0b3ad37"
+                    },
+                    {
+                      "key": "price",
+                      "value": "1069",
+                      "type": "text",
+                      "uuid": "20b445d8-a071-4315-8671-55a794f914c8"
+                    },
+                    {
+                      "key": "stock",
+                      "value": "250",
+                      "type": "text",
+                      "uuid": "43bbc553-9e43-4d84-9e95-05f603197e03"
+                    },
+                    {
+                      "key": "image_path",
+                      "type": "file",
+                      "uuid": "66c5d4d4-853f-416b-b8b2-4a3287a79829",
+                      "value": null,
+                      "disabled": true
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/product",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "product"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "category_id",
+                      "value": "4",
+                      "type": "text",
+                      "uuid": "66096e70-4e5f-477e-b885-96791366111b",
+                      "disabled": true
+                    },
+                    {
+                      "key": "product_name",
+                      "value": "Dell 16 Plus DB16250 Ice Blue -Utra 5 226V-16GB-1TBSSD - 16\" 2.5k-4Cell, 64WHr W11H-Office HS 2Y",
+                      "type": "text",
+                      "uuid": "fa0e6692-e73d-44c6-90be-0bb712bf5990",
+                      "disabled": true
+                    },
+                    {
+                      "key": "description",
+                      "type": "text",
+                      "uuid": "4f7e16a1-38c9-4dad-8e2e-ced4e633e858",
+                      "value": "CPU: Intel® Core™ Ultra 5 226V\nOS: Win 11 Home, Copilot+ PC\nLicense Office Home & Student 2024\nRAM: 16GB LPDDR5X on board\nStorage: SSD 1TB M.2\nGraphic: Intel® Arc™ Graphics\nDisplay: 16\"Non-Touch, 2.5K, IPS\nBattery: 4-cell integrated\nBacklit Copilot key Keyboard\nWeight: 4.12 lb (1.87 kg)\nWarranty: 2years",
+                      "disabled": true
+                    },
+                    {
+                      "key": "cost",
+                      "value": "1010",
+                      "type": "text",
+                      "uuid": "b4ac44c2-d04b-4126-9a67-f3947f6409a8",
+                      "disabled": true
+                    },
+                    {
+                      "key": "price",
+                      "value": "1069",
+                      "type": "text",
+                      "uuid": "ec141351-227b-4415-b7ea-e20cc7359d85",
+                      "disabled": true
+                    },
+                    {
+                      "key": "stock",
+                      "value": "300",
+                      "type": "text",
+                      "uuid": "7f0168b1-1039-46bc-8146-ab848cf5919a",
+                      "disabled": true
+                    },
+                    {
+                      "key": "image_path",
+                      "type": "file",
+                      "uuid": "8406affe-67ba-464c-98a2-9902cd8dbc05",
+                      "src": "/D:/Year4/Mobile App/videos/dell1.png"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/product/3",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "product",
+                    "3"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "delete",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/product/3",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "product",
+                    "3"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "search",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/product/search?product_name=m3",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "product",
+                    "search"
+                  ],
+                  "query": [
+                    {
+                      "key": "product_name",
+                      "value": "m3"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "auths",
+          "item": [
+            {
+              "name": "login",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"email\": \"admin@gmail.com\",\r\n    \"password\": \"admin12345\"\r\n}"
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "logout",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTY2MjU0OCwianRpIjoiNjhjNWRkYmUtYzJkZS00NjkyLWFmMjEtZDNkOTAyOWVjN2Y1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjEiLCJuYmYiOjE3Njk2NjI1NDgsImNzcmYiOiIwYWU0MmMwMS1lNTJmLTQwNDQtYWQwNy05OWE1Mjg5NWMxMzgiLCJleHAiOjE3Njk2NjYxNDgsInVzZXJfaWQiOiIxIiwidXNlcl9uYW1lIjoiVmEgQ2hhbm5seSIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaW1hZ2VfcGF0aCI6Ii9zdGF0aWMvYXNzZXRzL2ltYWdlcy91c2Vycy80MTgxNDFlNmIxY2M0OGM4YjI0YTA0NzYzNjlkNTQ4ZS5qcGcifQ.vRBlDqGHR3FxOhnPbnLYbPkdvbimo1JUmaMvfbR9cw8",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": []
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/auth/logout",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "auth",
+                    "logout"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "orders",
+          "item": [
+            {
+              "name": "getAll",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/order",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "order"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "getDetailById",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/order/20",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "order",
+                    "20"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "getByUser",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/order/user/3",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "order",
+                    "user",
+                    "3"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "updateStatus",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"status\": \"completed\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/order/20/status",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "order",
+                    "20",
+                    "status"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "report",
+          "item": [
+            {
+              "name": "getAll",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/admin/report?type=month",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "admin",
+                    "report"
+                  ],
+                  "query": [
+                    {
+                      "key": "type",
+                      "value": "month"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ],
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTY2MjU3MywianRpIjoiODIxYTQzN2ItYmU2Zi00MTM4LWI5NjgtM2MzNWVjYTVlNDRjIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjEiLCJuYmYiOjE3Njk2NjI1NzMsImNzcmYiOiJhNWNlMjdhMS0xMGViLTQ4NzgtOGNjMC0zNDEyMzZhMTY0MjYiLCJleHAiOjE3Njk2NjYxNzMsInVzZXJfaWQiOiIxIiwidXNlcl9uYW1lIjoiVmEgQ2hhbm5seSIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaW1hZ2VfcGF0aCI6Ii9zdGF0aWMvYXNzZXRzL2ltYWdlcy91c2Vycy80MTgxNDFlNmIxY2M0OGM4YjI0YTA0NzYzNjlkNTQ4ZS5qcGcifQ.69_r_9X0jN7D9UqVURGJLBtKpoLD6qs61cKbyPM_fzQ",
+            "type": "string"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {},
+            "exec": [
+              ""
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {},
+            "exec": [
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "front",
+      "item": [
+        {
+          "name": "categories",
+          "item": [
+            {
+              "name": "getAll",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "user_name",
+                      "value": "Koy David",
+                      "type": "text",
+                      "uuid": "f5ef8601-82db-4fd2-acf7-58d2c6a06cf7",
+                      "disabled": true
+                    },
+                    {
+                      "key": "email",
+                      "value": "david@gmail.com",
+                      "type": "text",
+                      "uuid": "df74a21e-6cb3-4d3c-b393-74070ed389ac",
+                      "disabled": true
+                    },
+                    {
+                      "key": "image_path",
+                      "type": "file",
+                      "uuid": "e5167ece-55f5-465f-a973-bd861d2194e5",
+                      "src": "/D:/MyCV/profile2.png"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/category",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "category"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "getById",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "user_name",
+                      "value": "Koy David",
+                      "type": "text",
+                      "uuid": "f5ef8601-82db-4fd2-acf7-58d2c6a06cf7",
+                      "disabled": true
+                    },
+                    {
+                      "key": "email",
+                      "value": "david@gmail.com",
+                      "type": "text",
+                      "uuid": "df74a21e-6cb3-4d3c-b393-74070ed389ac",
+                      "disabled": true
+                    },
+                    {
+                      "key": "image_path",
+                      "type": "file",
+                      "uuid": "e5167ece-55f5-465f-a973-bd861d2194e5",
+                      "src": "/D:/MyCV/profile2.png"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/category/30",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "category",
+                    "30"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "products",
+          "item": [
+            {
+              "name": "getAll",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/product",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "product"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "getById",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/product/5",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "product",
+                    "5"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "carts",
+          "item": [
+            {
+              "name": "gets",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/cart/user/5",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "cart",
+                    "user",
+                    "5"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "add",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"user_id\": 5,\r\n    \"product_id\": 1,\r\n    \"quantity\": 3\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/cart/add",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "cart",
+                    "add"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"user_id\": 5,\r\n    \"product_id\": 2,\r\n    \"change\": 1\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/cart/update",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "cart",
+                    "update"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "delete",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"user_id\": 5,\r\n    \"product_id\": 1\r\n}"
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/cart/remove",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "cart",
+                    "remove"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "clear",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/cart/clear/5",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "cart",
+                    "clear",
+                    "5"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "checkout",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"user_id\": 5\r\n}"
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/cart/checkout",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "cart",
+                    "checkout"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "getTracking",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/get-tracking/5",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "get-tracking",
+                    "5"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "auths",
+          "item": [
+            {
+              "name": "register",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "user_name",
+                      "value": "Test3",
+                      "type": "text",
+                      "uuid": "d1fecf2c-3a7d-4e33-ae17-3419dbe70f15"
+                    },
+                    {
+                      "key": "email",
+                      "value": "test3@gmail.com",
+                      "type": "text",
+                      "uuid": "cd93e95e-c129-4727-8d3d-0d5a05f57b9d"
+                    },
+                    {
+                      "key": "password",
+                      "value": "test12345",
+                      "type": "text",
+                      "uuid": "b45e5ad4-fa9e-4741-a5c7-6275375bbed6"
+                    },
+                    {
+                      "key": "image_path",
+                      "type": "file",
+                      "uuid": "a9c51dc7-894f-4d99-b572-acb8db42ab7c",
+                      "src": "/D:/Year4/Mobile App/videos/cencel icon.jpg",
+                      "disabled": true
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "login",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"email\": \"test3@gmail.com\",\r\n    \"password\": \"test3\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "logout",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTY2MjAwNCwianRpIjoiYTNjZjE0MzQtOWE0ZC00MGE0LWFjZmItNmUyMmM2MjczYWRmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjUiLCJuYmYiOjE3Njk2NjIwMDQsImNzcmYiOiJjNmQ0MWQ1My1hOGVkLTQ2NjktYjYzMi0wN2IyNjYxODdhMTMiLCJleHAiOjE3Njk2NjU2MDQsInVzZXJfaWQiOiI1IiwidXNlcl9uYW1lIjoiVGVzdDMiLCJlbWFpbCI6InRlc3QzQGdtYWlsLmNvbSIsInJvbGUiOiJjdXN0b21lciJ9.hrttWcSJaBQgAPOEWqdBT7N5aoE8RAnDDiDdhdWZAJ8",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/auth/logout",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "auth",
+                    "logout"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "request-reset-password",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"email\": \"test3@gmail.com\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/auth/request-reset-password",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "auth",
+                    "request-reset-password"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "reset-password",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"token\": \"fa08160d-fe64-4ba3-a72c-8d9b368bbd13\",\r\n    \"new_password\": \"test3\"\r\n}"
+                },
+                "url": {
+                  "raw": "http://54.79.210.36:5000/api/front/auth/reset-password",
+                  "protocol": "http",
+                  "host": [
+                    "54",
+                    "79",
+                    "210",
+                    "36"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "front",
+                    "auth",
+                    "reset-password"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ],
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTY2MjEyNSwianRpIjoiMmFjNDJhYjAtNmY5YS00ZjRlLWJmODktZTFiNDZlZmUxZDFiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjUiLCJuYmYiOjE3Njk2NjIxMjUsImNzcmYiOiIwZjRlN2Y3Zi0zNmU0LTQzYzYtODQ1YS04M2Q2MGJkMjQ0NmYiLCJleHAiOjE3Njk2NjU3MjUsInVzZXJfaWQiOiI1IiwidXNlcl9uYW1lIjoiVGVzdDMiLCJlbWFpbCI6InRlc3QzQGdtYWlsLmNvbSIsInJvbGUiOiJjdXN0b21lciJ9.TVm3W7yZx7PoBwuNJqzkHNMnqpnuhrOHUG62HLBxvc4",
+            "type": "string"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {},
+            "exec": [
+              ""
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {},
+            "exec": [
+              ""
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
